@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+
+members = [
+  "apps/cli",
+  "apps/web",
+  "crm/core",
+  "crm/ui",
+  "processes/core",
+  "processes/ui",
+  "shared",
+]
+
+[workspace.dependencies]
+tracing = "0.1.44"
